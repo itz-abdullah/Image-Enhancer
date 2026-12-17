@@ -1,0 +1,18 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Database and uploaded images (created automatically when the app runs)
+database/*.db
+static/uploads/
+
+# Sample images made by tools/generate_test_images.py
+test_images/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
